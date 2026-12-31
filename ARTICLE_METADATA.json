@@ -1,0 +1,16 @@
+{
+  "title": "Test Browser Storage Scope with Synthetic Markers",
+  "meta_title": "Test Browser Storage Scope with Synthetic Markers",
+  "description": "Observe synthetic localStorage and sessionStorage markers across reloads, independent tabs, origins and contexts without exporting existing stored data.",
+  "keywords": [
+    "browser storage scope",
+    "Playwright",
+    "browser automation",
+    "CDP"
+  ],
+  "slug": "browser-storage-scope",
+  "author": "repository-owner",
+  "date": "2026-12-31",
+  "status": "draft",
+  "canonical_url": "https://github.com/Arritola92/browser-storage-scope"
+}

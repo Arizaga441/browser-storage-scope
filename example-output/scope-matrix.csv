@@ -1,0 +1,8 @@
+check,expected_local,expected_session,observed_local,observed_session,status
+fresh-origin,false,false,false,false,accepted
+marker-written,true,true,true,true,accepted
+same-tab-reload,true,true,true,true,accepted
+independent-tab,true,false,true,false,accepted
+other-origin,false,false,false,false,accepted
+fresh-context,false,false,false,false,accepted
+targeted-cleanup,false,false,false,false,accepted

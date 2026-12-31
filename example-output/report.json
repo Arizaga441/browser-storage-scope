@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "status": "accepted",
+  "summary": {
+    "checks": 7,
+    "accepted": 7,
+    "review": 0
+  },
+  "checks": [
+    {
+      "id": "fresh-origin",
+      "expected": {
+        "local_present": false,
+        "session_present": false
+      },
+      "observed": {
+        "state": "observed",
+        "local_present": false,
+        "session_present": false
+      },
+      "status": "accepted"
+    },
+    {
+      "id": "marker-written",
+      "expected": {
+        "local_present": true,
+        "session_present": true
+      },
+      "observed": {
+        "state": "observed",
+        "local_present": true,
+        "session_present": true
+      },
+      "status": "accepted"
+    },
+    {
+      "id": "same-tab-reload",
+      "expected": {
+        "local_present": true,
+        "session_present": true
+      },
+      "observed": {
+        "state": "observed",
+        "local_present": true,
+        "session_present": true
+      },
+      "status": "accepted"
+    },
+    {
+      "id": "independent-tab",
+      "expected": {
+        "local_present": true,
+        "session_present": false
+      },
+      "observed": {
+        "state": "observed",
+        "local_present": true,
+        "session_present": false
+      },
+      "status": "accepted"
+    },
+    {
+      "id": "other-origin",
+      "expected": {
+        "local_present": false,
+        "session_present": false
+      },
+      "observed": {
+        "state": "observed",
+        "local_present": false,
+        "session_present": false
+      },
+      "status": "accepted"
+    },
+    {
+      "id": "fresh-context",
+      "expected": {
+        "local_present": false,
+        "session_present": false
+      },
+      "observed": {
+        "state": "observed",
+        "local_present": false,
+        "session_present": false
+      },
+      "status": "accepted"
+    },
+    {
+      "id": "targeted-cleanup",
+      "expected": {
+        "local_present": false,
+        "session_present": false
+      },
+      "observed": {
+        "state": "observed",
+        "local_present": false,
+        "session_present": false
+      },
+      "status": "accepted"
+    }
+  ],
+  "setup": "synthetic_marker_written",
+  "cleanup_requested": true,
+  "cleanup_confirmed": true,
+  "scope": "Observed namespaced fixture-marker presence only; no existing-key enumeration, storageState export or provider-wide isolation guarantee."
+}

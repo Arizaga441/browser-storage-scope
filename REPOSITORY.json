@@ -1,0 +1,10 @@
+{
+  "name": "browser-storage-scope",
+  "description": "Observe synthetic localStorage and sessionStorage markers across reloads, independent tabs, origins and contexts without exporting existing stored data.",
+  "topics": [
+    "playwright",
+    "browser-automation",
+    "nstdata"
+  ],
+  "language": "English"
+}
